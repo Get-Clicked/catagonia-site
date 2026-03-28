@@ -1,0 +1,254 @@
+---
+import '../styles/global.css'
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Catagonia — Premium outdoor adventure gear for the most underestimated explorers on Earth." />
+    <title>Catagonia — The planet needs every paw.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-warm-white text-charcoal">
+
+    <!-- Nav -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-warm-white/95 backdrop-blur-sm border-b border-stone">
+      <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+        <a href="/" class="text-xl font-bold tracking-tight">Catagonia</a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#products" class="text-sm font-medium text-muted hover:text-charcoal transition-colors">Shop</a>
+          <a href="#mission" class="text-sm font-medium text-muted hover:text-charcoal transition-colors">Mission</a>
+          <a href="#products" class="text-sm font-medium text-muted hover:text-charcoal transition-colors">Gear</a>
+          <a href="#values" class="text-sm font-medium text-muted hover:text-charcoal transition-colors">Stories</a>
+        </div>
+        <a href="#products" class="text-sm font-semibold bg-forest text-white px-5 py-2.5 rounded hover:bg-forest-dark transition-colors">
+          Find Your Trail
+        </a>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="relative h-screen min-h-[600px] flex items-center justify-center">
+      <div class="absolute inset-0">
+        <img
+          src="/images/summit-cat.png"
+          alt="Cat standing on a mountain summit at sunrise"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-black/20"></div>
+      </div>
+      <div class="relative z-10 text-center text-white px-6 max-w-4xl">
+        <h1 class="text-5xl md:text-7xl font-bold tracking-tight leading-tight mb-6 drop-shadow-lg">
+          Your cat wasn't built for the&nbsp;couch.
+        </h1>
+        <p class="text-lg md:text-xl text-white/90 mb-10 max-w-xl mx-auto leading-relaxed drop-shadow-md">
+          The planet needs every paw. Premium adventure gear for the most underestimated explorers on Earth.
+        </p>
+        <a href="#products" class="inline-block bg-white text-charcoal font-semibold px-8 py-4 text-base rounded hover:bg-stone transition-colors">
+          Shop the Collection
+        </a>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section id="mission" class="py-24 md:py-32">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <p class="text-2xl md:text-3xl font-medium leading-relaxed mb-8 text-charcoal">
+          The outdoor industry has ignored cats for decades. Dogs get hiking boots, life jackets, trail packs. Cats get a laser pointer and a cardboard box. This is a failure of imagination.
+        </p>
+        <p class="text-sm text-muted uppercase tracking-widest font-medium">
+          We don't make pet products. We make gear. There's a difference.
+        </p>
+      </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section id="products" class="py-24 md:py-32 bg-white">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+          <!-- The Meowntaineer -->
+          <div class="group">
+            <div class="aspect-[4/3] overflow-hidden rounded-lg bg-stone mb-5">
+              <img
+                src="/images/meowntaineer-detail.png"
+                alt="The Meowntaineer trail harness in detail"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="text-lg font-semibold">The Meowntaineer</h3>
+              <span class="text-lg font-medium">$89</span>
+            </div>
+            <p class="text-muted text-sm mb-4 leading-relaxed">
+              The last harness you'll ever buy — we mean it. Recycled ocean plastic webbing, reflective stitching.
+            </p>
+            <a href="#" class="text-sm font-semibold text-forest hover:text-forest-dark transition-colors">
+              Gear Up &rarr;
+            </a>
+          </div>
+
+          <!-- The Catpack -->
+          <div class="group">
+            <div class="aspect-[4/3] overflow-hidden rounded-lg bg-stone mb-5">
+              <img
+                src="/images/trail-catpack.png"
+                alt="The Catpack backpack carrier on the trail"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="text-lg font-semibold">The Catpack</h3>
+              <span class="text-lg font-medium">$119</span>
+            </div>
+            <p class="text-muted text-sm mb-4 leading-relaxed">
+              For when they're over it (mile 0.3). Ventilated mesh, internal hammock.
+            </p>
+            <a href="#" class="text-sm font-semibold text-forest hover:text-forest-dark transition-colors">
+              Gear Up &rarr;
+            </a>
+          </div>
+
+          <!-- Nano Fluff -->
+          <div class="group">
+            <div class="aspect-[4/3] overflow-hidden rounded-lg bg-stone mb-5">
+              <img
+                src="/images/basecamp-nap.png"
+                alt="Nano Fluff insulated sleeping pad at basecamp"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="text-lg font-semibold">Nano Fluff</h3>
+              <span class="text-lg font-medium">$75</span>
+            </div>
+            <p class="text-muted text-sm mb-4 leading-relaxed">
+              They'll sleep 16 hours anyway — make it count. 800-fill recycled down alternative.
+            </p>
+            <a href="#" class="text-sm font-semibold text-forest hover:text-forest-dark transition-colors">
+              Gear Up &rarr;
+            </a>
+          </div>
+
+          <!-- Better Shedder -->
+          <div class="group">
+            <div class="aspect-[4/3] overflow-hidden rounded-lg bg-stone mb-5">
+              <img
+                src="/images/adventure-buddies.png"
+                alt="Better Shedder fleece jacket on adventure cats"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="text-lg font-semibold">Better Shedder</h3>
+              <span class="text-lg font-medium">$55</span>
+            </div>
+            <p class="text-muted text-sm mb-4 leading-relaxed">
+              Yes, they have fur. No, it's not enough. Midweight fleece for transition seasons.
+            </p>
+            <a href="#" class="text-sm font-semibold text-forest hover:text-forest-dark transition-colors">
+              Gear Up &rarr;
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Don't Buy This Harness -->
+    <section class="relative py-32 md:py-40">
+      <div class="absolute inset-0">
+        <img
+          src="/images/dont-buy-this-harness.png"
+          alt="Worn Meowntaineer harness"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-black/55"></div>
+      </div>
+      <div class="relative z-10 max-w-3xl mx-auto px-6 text-white">
+        <h2 class="text-4xl md:text-6xl font-bold tracking-tight mb-8 uppercase">
+          Don't Buy This Harness
+        </h2>
+        <p class="text-lg md:text-xl leading-relaxed text-white/90 max-w-2xl">
+          Unless yours is worn out. We'd rather repair your old Meowntaineer than sell you a new one. Every return gets inspected, repaired, and resold through our Worn Fur program. Because the most sustainable gear is the gear you already own.
+        </p>
+      </div>
+    </section>
+
+    <!-- Values Bar -->
+    <section id="values" class="py-24 md:py-32 bg-white border-t border-stone">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-16">
+          <div class="text-center md:text-left">
+            <h3 class="text-base font-bold mb-3">1% for the Wild</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Every purchase funds wilderness restoration. Not marketing budgets. Not executive retreats. Trails, habitats, open land.
+            </p>
+          </div>
+          <div class="text-center md:text-left">
+            <h3 class="text-base font-bold mb-3">Worn Fur Program</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Used gear exchange. Send it back, we'll repair it, resell it, keep it out of a landfill. Repair&nbsp;&gt;&nbsp;Replace.
+            </p>
+          </div>
+          <div class="text-center md:text-left">
+            <h3 class="text-base font-bold mb-3">The Pawprint</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Our annual sustainability report. Every stitch accounted for. Every supply chain decision documented and public.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 md:py-20 border-t border-stone">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+          <div>
+            <p class="text-lg font-bold mb-1">Catagonia</p>
+            <p class="text-sm text-muted mb-4">Portland, OR</p>
+            <p class="text-sm text-muted italic">The planet needs every paw.</p>
+          </div>
+          <div>
+            <h4 class="text-xs font-semibold uppercase tracking-widest text-muted mb-4">Explore</h4>
+            <ul class="space-y-2.5">
+              <li><a href="#products" class="text-sm text-charcoal hover:text-forest transition-colors">Shop</a></li>
+              <li><a href="#mission" class="text-sm text-charcoal hover:text-forest transition-colors">Mission</a></li>
+              <li><a href="#values" class="text-sm text-charcoal hover:text-forest transition-colors">Sustainability</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-xs font-semibold uppercase tracking-widest text-muted mb-4">Programs</h4>
+            <ul class="space-y-2.5">
+              <li><a href="#" class="text-sm text-charcoal hover:text-forest transition-colors">Worn Fur</a></li>
+              <li><a href="#" class="text-sm text-charcoal hover:text-forest transition-colors">The Pawprint</a></li>
+              <li><a href="#" class="text-sm text-charcoal hover:text-forest transition-colors">1% for the Wild</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-stone">
+          <div class="flex items-center gap-6 mb-4 md:mb-0">
+            <a href="#" class="text-muted hover:text-charcoal transition-colors" aria-label="Instagram">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="text-muted hover:text-charcoal transition-colors" aria-label="YouTube">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="#" class="text-muted hover:text-charcoal transition-colors" aria-label="TikTok">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+            </a>
+          </div>
+          <p class="text-xs text-muted">
+            Fair Trade Catnip Supply Chain Certified
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
